@@ -53,7 +53,7 @@
             <!-- Course detail template changes go here -->
             {% if user.is_authenticaded %}
             </br>
-            <button class="btn btn-primary btn-block" data-toggle="collapse" data-target="#exam">Start Exam</TAG>
+            <button class="btn btn-primary btn-block" data-toggle="collapse" data-target="#exam">Start Exam</button>
             <div id="exam" class="collapse">
                  <div id="exam" class="collapse">
                 <form id="questionform" action="{% url 'onlinecourse:submit' course.id %}" method="POST">
